@@ -44,3 +44,5 @@ Consultas: [`consultas.sql`](consultas.sql)
 - Usar padrões mais específicos no `grep` (por exemplo, `' 400 '` com espaços, para não capturar números dentro de outros campos) e escapar os pontos em endereços IP
 - Criar um script único (shell) que execute toda a investigação de logs
 - Parametrizar as consultas por período
+
+
