@@ -1,3 +1,5 @@
+# Comandos usados na análise de logs (Sprint 6, TripleTen)
+
 # Tarefa 1: buscar requisições de IPs que começam com 233.201 (recursivo, em todos os arquivos)
 cd ~/logs/2019/12
 grep -R '^233.201'
